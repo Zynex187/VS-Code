@@ -38,3 +38,22 @@
 .icon-button img {
   width: 1.4rem;
 }
+
+@media (max-width: 48rem) {
+  .sidebar {
+    flex-direction: row;
+    gap: 0.5rem;
+    padding-top: 0;
+    border-right: none;
+  }
+
+  .icon-button {
+    width: 2.8rem;
+    height: 2.8rem;
+  }
+
+  .icon-button--menu {
+    order: -1;
+    margin-top: 0;
+  }
+}

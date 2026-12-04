@@ -77,3 +77,118 @@
 .card--small .price {
   font-size: 1.4rem;
 }
+
+@media (max-width: 48rem) {
+  .more__title {
+    display: block;
+    margin: 0.8rem 0 1.1rem;
+  }
+
+  .more__list {
+    grid-template-columns: 1fr;
+    grid-auto-rows: auto;
+    gap: 0.8rem;
+    height: auto;
+  }
+
+  .card--small {
+    grid-template-columns: 6.5rem 1fr auto;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "image title kcal"
+      "image text text"
+      "image bottom bottom";
+    column-gap: 0.7rem;
+    padding: 0.8rem 0.9rem 0.9rem;
+    border-radius: 1.5rem;
+    text-align: left;
+  }
+
+  .card--small .dots,
+  .card__text--desktop {
+    display: none;
+  }
+
+  .card__text--mobile {
+    display: block;
+  }
+
+  .card--small .kcal {
+    flex-direction: row;
+    gap: 0.3rem;
+    width: auto;
+    height: auto;
+    border: none;
+    background: none;
+    font-size: 0.8rem;
+  }
+
+  .card--small .kcal__number {
+    font-weight: 400;
+    color: var(--color-text-small);
+  }
+
+  .card--small .card__image {
+    align-self: center;
+    width: 6.5rem;
+    height: auto;
+    margin: 0;
+  }
+
+  .card--small .card__title {
+    align-self: center;
+    font-size: 1.1rem;
+  }
+
+  .card--small .card__text {
+    margin: 0.3rem 0 0.6rem;
+  }
+
+  .card--small .card__bottom {
+    gap: 0.5rem;
+  }
+
+  .card--small .counter {
+    height: 2.3rem;
+  }
+
+  .card--small .counter__button {
+    width: 1.6rem;
+  }
+
+  .card--small .price {
+    font-size: 1.3rem;
+  }
+
+  .card--small .cart-button {
+    width: 2.8rem;
+    height: 2.8rem;
+  }
+}
+
+@media (max-width: 22.5rem) {
+  .card--small {
+    grid-template-columns: 4.5rem 1fr auto;
+  }
+
+  .card--small .card__image {
+    width: 4.5rem;
+  }
+
+  .card--small .card__title {
+    font-size: 1rem;
+  }
+
+  .card--small .counter__button {
+    width: 1.4rem;
+  }
+
+  .card--small .price {
+    font-size: 1.1rem;
+  }
+
+  .card--small .cart-button {
+    width: 2.3rem;
+    height: 2.3rem;
+  }
+}

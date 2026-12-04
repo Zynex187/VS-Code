@@ -30,3 +30,40 @@
   gap: 1.3rem;
   padding: 0 3rem 3rem;
 }
+
+@media (min-width: 90rem) {
+  .page {
+    max-width: 90rem;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 64rem) {
+  .products {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 48rem) {
+  .page {
+    grid-template-columns: auto 1fr;
+    grid-template-areas:
+      "sidebar auth"
+      "nav nav"
+      "main main";
+    row-gap: 0.9rem;
+    min-height: 0;
+    padding: 1.1rem 1.3rem 2.5rem;
+  }
+
+  .nav,
+  .auth {
+    padding: 0;
+  }
+
+  .products {
+    gap: 0.9rem;
+    margin-top: 0.5rem;
+    padding: 0;
+  }
+}
