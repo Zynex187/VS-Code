@@ -1,0 +1,141 @@
+.card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    "dots kcal"
+    "image image"
+    "title title"
+    "chips chips"
+    "text text"
+    "bottom bottom";
+}
+
+.dots {
+  grid-area: dots;
+  display: flex;
+  gap: 0.4rem;
+  padding-top: 0.4rem;
+}
+
+.dot {
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background-color: var(--color-dot);
+}
+
+.dot--active {
+  background-color: var(--color-dot-active);
+}
+
+.kcal {
+  grid-area: kcal;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  background-color: var(--color-white);
+  font-family: var(--font-sans);
+  font-size: 0.6rem;
+  line-height: 1.1;
+  color: var(--color-text-small);
+}
+
+.kcal__number {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.card__image {
+  grid-area: image;
+  justify-self: center;
+  width: 100%;
+}
+
+.card__title {
+  grid-area: title;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.card__text {
+  grid-area: text;
+}
+
+.card__bottom {
+  grid-area: bottom;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  height: 3rem;
+  padding: 0 0.4rem;
+  border-radius: 0.9rem;
+  background-color: var(--color-counter-big);
+  font-family: var(--font-sans);
+}
+
+.counter__button {
+  width: 2.3rem;
+  height: 2.3rem;
+  font-size: 1.1rem;
+  color: var(--color-text-small);
+  transition: color 0.2s;
+}
+
+.counter__button:hover {
+  color: var(--color-text);
+}
+
+.counter__button--plus {
+  color: var(--color-green);
+}
+
+.counter__button--plus:hover {
+  color: var(--color-cart-text);
+}
+
+.counter__number {
+  min-width: 2.3rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.price {
+  margin-left: auto;
+  font-family: var(--font-sans);
+  font-weight: 700;
+}
+
+.cart-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.9rem;
+  background-color: var(--color-cart);
+  color: var(--color-cart-text);
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.cart-button:hover {
+  background-color: var(--color-green);
+  color: var(--color-white);
+}
+
+.cart-button .material-symbols-outlined {
+  font-size: 1.3rem;
+}
