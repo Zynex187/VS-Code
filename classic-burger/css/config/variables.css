@@ -1,0 +1,21 @@
+:root {
+  --font-serif: "Gelasio", serif;
+  --font-sans: "Inter", sans-serif;
+
+  --color-text: #1a1a1a;
+  --color-text-big: #5e5e5e;
+  --color-text-small: #6b6b6b;
+  --color-white: #ffffff;
+  --color-green: #15803d;
+  --color-login: #c2410c;
+  --color-signup: #fdece7;
+  --color-signup-text: #b4381a;
+  --color-cart: #e3f1e7;
+  --color-cart-text: #166534;
+  --color-dot: #d4d4d4;
+  --color-dot-active: #e8603c;
+  --color-card-small: #f6f6f6;
+  --color-border: #e8e8e8;
+  --color-counter-big: #f2f2f2;
+  --color-counter-small: #e9e9e9;
+}
