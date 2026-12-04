@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classic Burger</title>
+  </head>
+  <body>
+    <div class="page">
+      <aside class="sidebar">
+        <button class="icon-button">
+          <span class="material-symbols-outlined">search</span>
+        </button>
+        <button class="icon-button icon-button--menu">
+          <img src="assets/icons/menu-dots.svg" alt="Menu" />
+        </button>
+      </aside>
+
+      <nav class="nav">
+        <a class="nav__link" href="#">Home</a>
+        <a class="nav__link nav__link--active" href="#">Products</a>
+        <a class="nav__link" href="#">Recipes</a>
+        <a class="nav__link" href="#">About</a>
+      </nav>
+
+      <div class="auth">
+        <a class="button button--login" href="#">Log in</a>
+        <a class="button button--signup" href="#">Sign up</a>
+      </div>
+
+      <main class="products">
+        <article class="card card--big">
+          <div class="dots">
+            <span class="dot dot--active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <p class="kcal"><span class="kcal__number">472</span> kcal</p>
+          <img
+            class="card__image"
+            src="assets/images/classic-burger.svg"
+            alt="Classic Burger"
+          />
+          <h1 class="card__title">Classic Burger</h1>
+          <ul class="chips">
+            <li class="chip">Fat – <b>26 g</b></li>
+            <li class="chip">Saturates – <b>10 g</b></li>
+            <li class="chip">Sugars – <b>18 g</b></li>
+            <li class="chip">Salt – <b>1 g</b></li>
+          </ul>
+          <p class="card__text">
+            The classic burger is an all-time BBQ favourite. Juicy beef patties
+            with crispy bacon, cheddar, onion, tomato and fresh lettuce, all
+            tucked into a toasted sesame bun.
+          </p>
+          <div class="card__bottom">
+            <div class="counter">
+              <button class="counter__button">−</button>
+              <span class="counter__number">0</span>
+              <button class="counter__button counter__button--plus">+</button>
+            </div>
+            <p class="price">$16</p>
+            <button class="cart-button cart-button--big">
+              <span class="material-symbols-outlined">shopping_cart</span>
+              <span class="cart-button__text">Add to Cart</span>
+            </button>
+          </div>
+        </article>
+
+        <section class="more">
+          <h2 class="more__title">More burgers</h2>
+          <div class="more__list">
+            <article class="card card--small">
+              <div class="dots">
+                <span class="dot dot--active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+              </div>
+              <p class="kcal"><span class="kcal__number">326</span> kcal</p>
+              <img
+                class="card__image"
+                src="assets/images/double-burger.svg"
+                alt="Double Burger"
+              />
+              <h3 class="card__title">Double Burger</h3>
+              <p class="card__text card__text--desktop">
+                Two beef patties, double cheddar, tomato and crisp lettuce.
+              </p>
+              <p class="card__text card__text--mobile">
+                Two beef patties, double cheddar and tomato.
+              </p>
+              <div class="card__bottom">
+                <div class="counter">
+                  <button class="counter__button">−</button>
+                  <span class="counter__number">0</span>
+                  <button class="counter__button counter__button--plus">
+                    +
+                  </button>
+                </div>
+                <p class="price">$18</p>
+                <button class="cart-button">
+                  <span class="material-symbols-outlined">shopping_cart</span>
+                </button>
+              </div>
+            </article>
+
+            <article class="card card--small">
+              <div class="dots">
+                <span class="dot dot--active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+              </div>
+              <p class="kcal"><span class="kcal__number">218</span> kcal</p>
+              <img
+                class="card__image"
+                src="assets/images/green-burger.svg"
+                alt="Green Burger"
+              />
+              <h3 class="card__title">Green Burger</h3>
+              <p class="card__text card__text--desktop">
+                Spinach bun, crispy chicken, fresh herbs and lemon mayo.
+              </p>
+              <p class="card__text card__text--mobile">
+                Spinach bun, crispy chicken and fresh herbs.
+              </p>
+              <div class="card__bottom">
+                <div class="counter">
+                  <button class="counter__button">−</button>
+                  <span class="counter__number">0</span>
+                  <button class="counter__button counter__button--plus">
+                    +
+                  </button>
+                </div>
+                <p class="price">$20</p>
+                <button class="cart-button">
+                  <span class="material-symbols-outlined">shopping_cart</span>
+                </button>
+              </div>
+            </article>
+
+            <article class="card card--small">
+              <div class="dots">
+                <span class="dot dot--active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+              </div>
+              <p class="kcal"><span class="kcal__number">280</span> kcal</p>
+              <img
+                class="card__image"
+                src="assets/images/taj-chili-burger.svg"
+                alt="Taj Chili Burger"
+              />
+              <h3 class="card__title">Taj Chili Burger</h3>
+              <p class="card__text card__text--desktop">
+                Beetroot bun, spicy beef, pickled onion and mango chili sauce.
+              </p>
+              <p class="card__text card__text--mobile">
+                Beetroot bun, spicy beef and mango chili sauce.
+              </p>
+              <div class="card__bottom">
+                <div class="counter">
+                  <button class="counter__button">−</button>
+                  <span class="counter__number">0</span>
+                  <button class="counter__button counter__button--plus">
+                    +
+                  </button>
+                </div>
+                <p class="price">$22</p>
+                <button class="cart-button">
+                  <span class="material-symbols-outlined">shopping_cart</span>
+                </button>
+              </div>
+            </article>
+
+            <article class="card card--small">
+              <div class="dots">
+                <span class="dot dot--active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+              </div>
+              <p class="kcal"><span class="kcal__number">312</span> kcal</p>
+              <img
+                class="card__image"
+                src="assets/images/healthy-burger.svg"
+                alt="Healthy Burger"
+              />
+              <h3 class="card__title">Healthy Burger</h3>
+              <p class="card__text card__text--desktop">
+                Grilled chicken, avocado sauce, tomato and baby spinach.
+              </p>
+              <p class="card__text card__text--mobile">
+                Grilled chicken, avocado sauce and spinach.
+              </p>
+              <div class="card__bottom">
+                <div class="counter">
+                  <button class="counter__button">−</button>
+                  <span class="counter__number">0</span>
+                  <button class="counter__button counter__button--plus">
+                    +
+                  </button>
+                </div>
+                <p class="price">$14</p>
+                <button class="cart-button">
+                  <span class="material-symbols-outlined">shopping_cart</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
